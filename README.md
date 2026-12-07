@@ -7,72 +7,72 @@ Petit outil en Python pour trier et filtrer une liste d'actions : variation du j
 Ce tableau se met à jour tout seul : toutes les heures pendant la séance de Paris, GitHub récupère les vrais cours sur Yahoo Finance et refait le tri. Le programme est dans `classement.py`, et l'automatisation dans `.github/workflows/classement.yml`.
 
 <!-- CLASSEMENT:DEBUT -->
-_Mis à jour le 04/12/2026 à 18:40 (heure de Paris). Derniers cours : 04/12/2026 17:39, différés d'environ 15 min. Source : Yahoo Finance. 40 valeurs du CAC 40._
+_Mis à jour le 07/12/2026 à 10:45 (heure de Paris). Derniers cours : 07/12/2026 10:29, différés d'environ 15 min. Source : Yahoo Finance. 40 valeurs du CAC 40._
 
 ### Plus fortes hausses du jour
 
 | # | Société | Variation |
 |---:|---|---:|
-| 1 | Capgemini | +4,28 % |
-| 2 | Teleperformance | +3,51 % |
-| 3 | Publicis | +2,03 % |
-| 4 | Pernod Ricard | +2,00 % |
-| 5 | Eurofins Scientific | +1,63 % |
+| 1 | Teleperformance | +3,36 % |
+| 2 | Renault | +2,07 % |
+| 3 | Société Générale | +2,02 % |
+| 4 | Eurofins Scientific | +1,94 % |
+| 5 | Capgemini | +1,92 % |
 
 ### Plus fortes baisses du jour
 
 | # | Société | Variation |
 |---:|---|---:|
-| 1 | STMicroelectronics | -3,47 % |
-| 2 | Schneider Electric | -2,77 % |
-| 3 | Renault | -2,35 % |
-| 4 | Legrand | -1,85 % |
-| 5 | Safran | -1,34 % |
+| 1 | STMicroelectronics | -2,04 % |
+| 2 | Edenred | -1,55 % |
+| 3 | Hermès | -0,85 % |
+| 4 | Airbus | -0,69 % |
+| 5 | Safran | -0,58 % |
 
 ### Plus grandes capitalisations
 
 | # | Société | Capitalisation |
 |---:|---|---:|
-| 1 | L'Oréal | 247,40 Md€ |
-| 2 | LVMH | 194,61 Md€ |
-| 3 | TotalEnergies | 176,25 Md€ |
-| 4 | Airbus | 158,50 Md€ |
-| 5 | Hermès | 136,09 Md€ |
-| 6 | Schneider Electric | 135,92 Md€ |
-| 7 | Safran | 128,08 Md€ |
-| 8 | Air Liquide | 123,56 Md€ |
-| 9 | Sanofi | 119,62 Md€ |
-| 10 | BNP Paribas | 102,41 Md€ |
+| 1 | L'Oréal | 248,10 Md€ |
+| 2 | LVMH | 195,17 Md€ |
+| 3 | TotalEnergies | 178,15 Md€ |
+| 4 | Airbus | 157,40 Md€ |
+| 5 | Schneider Electric | 135,70 Md€ |
+| 6 | Hermès | 134,94 Md€ |
+| 7 | Safran | 127,33 Md€ |
+| 8 | Air Liquide | 123,36 Md€ |
+| 9 | Sanofi | 119,04 Md€ |
+| 10 | BNP Paribas | 103,82 Md€ |
 
 ### Rendements du dividende les plus élevés
 
 | # | Société | Rendement |
 |---:|---|---:|
-| 1 | Crédit Agricole | 10,66 % |
-| 2 | Renault | 7,91 % |
-| 3 | Carrefour | 6,98 % |
-| 4 | Teleperformance | 6,92 % |
-| 5 | BNP Paribas | 6,84 % |
-| 6 | Pernod Ricard | 6,65 % |
-| 7 | Edenred | 5,30 % |
+| 1 | Crédit Agricole | 10,78 % |
+| 2 | Renault | 8,27 % |
+| 3 | Carrefour | 7,01 % |
+| 4 | BNP Paribas | 6,91 % |
+| 5 | Teleperformance | 6,82 % |
+| 6 | Pernod Ricard | 6,59 % |
+| 7 | Edenred | 5,29 % |
 | 8 | Engie | 5,13 % |
-| 9 | AXA | 4,94 % |
-| 10 | Orange | 4,92 % |
+| 9 | AXA | 5,00 % |
+| 10 | Orange | 4,95 % |
 
 ### PER les plus bas (bénéfices positifs)
 
 | # | Société | PER |
 |---:|---|---:|
-| 1 | Michelin | 3,16 |
-| 2 | Orange | 3,73 |
-| 3 | Carrefour | 6,43 |
-| 4 | Crédit Agricole | 7,62 |
-| 5 | Renault | 8,14 |
-| 6 | BNP Paribas | 8,17 |
-| 7 | Société Générale | 8,33 |
-| 8 | Teleperformance | 8,35 |
-| 9 | Unibail-Rodamco-Westfield | 8,79 |
-| 10 | TotalEnergies | 9,34 |
+| 1 | Michelin | 3,19 |
+| 2 | Orange | 3,75 |
+| 3 | Carrefour | 6,50 |
+| 4 | Crédit Agricole | 7,73 |
+| 5 | BNP Paribas | 8,29 |
+| 6 | Renault | 8,31 |
+| 7 | Société Générale | 8,49 |
+| 8 | Teleperformance | 8,63 |
+| 9 | Unibail-Rodamco-Westfield | 8,84 |
+| 10 | TotalEnergies | 9,45 |
 <!-- CLASSEMENT:FIN -->
 
 ## Tri d'un fichier CSV
