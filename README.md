@@ -7,42 +7,42 @@ Petit outil en Python pour trier et filtrer une liste d'actions : variation du j
 Ce tableau se met à jour tout seul : toutes les heures pendant la séance de Paris, GitHub récupère les vrais cours sur Yahoo Finance et refait le tri. Le programme est dans `classement.py`, et l'automatisation dans `.github/workflows/classement.yml`.
 
 <!-- CLASSEMENT:DEBUT -->
-_Mis à jour le 10/12/2026 à 11:20 (heure de Paris). Derniers cours : 10/12/2026 11:05, différés d'environ 15 min. Source : Yahoo Finance. 40 valeurs du CAC 40._
+_Mis à jour le 10/12/2026 à 13:52 (heure de Paris). Derniers cours : 10/12/2026 13:37, différés d'environ 15 min. Source : Yahoo Finance. 40 valeurs du CAC 40._
 
 ### Plus fortes hausses du jour
 
 | # | Société | Variation |
 |---:|---|---:|
-| 1 | Thales | +0,94 % |
-| 2 | Orange | +0,94 % |
-| 3 | Engie | +0,84 % |
-| 4 | Hermès | +0,76 % |
-| 5 | Legrand | +0,56 % |
+| 1 | Orange | +1,29 % |
+| 2 | Thales | +1,16 % |
+| 3 | Safran | +0,85 % |
+| 4 | Bureau Veritas | +0,68 % |
+| 5 | Legrand | +0,49 % |
 
 ### Plus fortes baisses du jour
 
 | # | Société | Variation |
 |---:|---|---:|
-| 1 | Capgemini | -2,57 % |
-| 2 | Dassault Systèmes | -2,46 % |
-| 3 | Teleperformance | -2,43 % |
-| 4 | Stellantis | -2,39 % |
-| 5 | Air Liquide | -1,89 % |
+| 1 | Capgemini | -2,88 % |
+| 2 | Dassault Systèmes | -2,85 % |
+| 3 | Teleperformance | -2,73 % |
+| 4 | Stellantis | -2,00 % |
+| 5 | Michelin | -1,98 % |
 
 ### Plus grandes capitalisations
 
 | # | Société | Capitalisation |
 |---:|---|---:|
-| 1 | L'Oréal | 247,03 Md€ |
-| 2 | LVMH | 193,48 Md€ |
-| 3 | TotalEnergies | 175,27 Md€ |
-| 4 | Airbus | 159,72 Md€ |
-| 5 | Schneider Electric | 135,71 Md€ |
-| 6 | Safran | 131,57 Md€ |
-| 7 | Hermès | 131,43 Md€ |
-| 8 | Air Liquide | 120,42 Md€ |
-| 9 | Sanofi | 117,62 Md€ |
-| 10 | BNP Paribas | 103,34 Md€ |
+| 1 | L'Oréal | 246,90 Md€ |
+| 2 | LVMH | 191,91 Md€ |
+| 3 | TotalEnergies | 175,60 Md€ |
+| 4 | Airbus | 159,45 Md€ |
+| 5 | Schneider Electric | 135,74 Md€ |
+| 6 | Safran | 132,09 Md€ |
+| 7 | Hermès | 130,81 Md€ |
+| 8 | Air Liquide | 120,33 Md€ |
+| 9 | Sanofi | 117,65 Md€ |
+| 10 | BNP Paribas | 102,87 Md€ |
 
 ### Rendements du dividende les plus élevés
 
@@ -63,16 +63,16 @@ _Mis à jour le 10/12/2026 à 11:20 (heure de Paris). Derniers cours : 10/12/202
 
 | # | Société | PER |
 |---:|---|---:|
-| 1 | Michelin | 3,15 |
-| 2 | Orange | 3,83 |
-| 3 | Carrefour | 6,36 |
-| 4 | Crédit Agricole | 7,67 |
-| 5 | Renault | 7,92 |
-| 6 | BNP Paribas | 8,17 |
-| 7 | Société Générale | 8,27 |
-| 8 | Teleperformance | 8,42 |
-| 9 | Unibail-Rodamco-Westfield | 8,68 |
-| 10 | TotalEnergies | 9,30 |
+| 1 | Michelin | 3,14 |
+| 2 | Orange | 3,85 |
+| 3 | Carrefour | 6,35 |
+| 4 | Crédit Agricole | 7,65 |
+| 5 | Renault | 7,90 |
+| 6 | BNP Paribas | 8,13 |
+| 7 | Société Générale | 8,25 |
+| 8 | Teleperformance | 8,40 |
+| 9 | Unibail-Rodamco-Westfield | 8,67 |
+| 10 | TotalEnergies | 9,32 |
 <!-- CLASSEMENT:FIN -->
 
 ## Tri d'un fichier CSV
