@@ -7,72 +7,72 @@ Petit outil en Python pour trier et filtrer une liste d'actions : variation du j
 Ce tableau se met à jour tout seul : toutes les heures pendant la séance de Paris, GitHub récupère les vrais cours sur Yahoo Finance et refait le tri. Le programme est dans `classement.py`, et l'automatisation dans `.github/workflows/classement.yml`.
 
 <!-- CLASSEMENT:DEBUT -->
-_Mis à jour le 11/12/2026 à 19:07 (heure de Paris). Derniers cours : 11/12/2026 17:39, différés d'environ 15 min. Source : Yahoo Finance. 40 valeurs du CAC 40._
+_Mis à jour le 14/12/2026 à 11:31 (heure de Paris). Derniers cours : 14/12/2026 11:16, différés d'environ 15 min. Source : Yahoo Finance. 40 valeurs du CAC 40._
 
 ### Plus fortes hausses du jour
 
 | # | Société | Variation |
 |---:|---|---:|
-| 1 | Stellantis | +3,61 % |
-| 2 | Renault | +2,70 % |
-| 3 | Safran | +2,62 % |
-| 4 | Accor | +2,58 % |
-| 5 | STMicroelectronics | +1,91 % |
+| 1 | Teleperformance | +2,29 % |
+| 2 | Orange | +2,27 % |
+| 3 | Stellantis | +2,19 % |
+| 4 | Saint-Gobain | +1,99 % |
+| 5 | Société Générale | +1,39 % |
 
 ### Plus fortes baisses du jour
 
 | # | Société | Variation |
 |---:|---|---:|
-| 1 | TotalEnergies | -4,56 % |
-| 2 | ArcelorMittal | -2,49 % |
-| 3 | Société Générale | -1,95 % |
-| 4 | Teleperformance | -1,65 % |
-| 5 | BNP Paribas | -1,58 % |
+| 1 | Safran | -1,04 % |
+| 2 | Danone | -0,71 % |
+| 3 | Eurofins Scientific | -0,49 % |
+| 4 | LVMH | -0,46 % |
+| 5 | Thales | -0,40 % |
 
 ### Plus grandes capitalisations
 
 | # | Société | Capitalisation |
 |---:|---|---:|
-| 1 | L'Oréal | 245,99 Md€ |
-| 2 | LVMH | 190,36 Md€ |
-| 3 | TotalEnergies | 166,40 Md€ |
-| 4 | Airbus | 159,88 Md€ |
-| 5 | Safran | 134,44 Md€ |
+| 1 | L'Oréal | 246,39 Md€ |
+| 2 | LVMH | 189,48 Md€ |
+| 3 | TotalEnergies | 167,34 Md€ |
+| 4 | Airbus | 159,96 Md€ |
+| 5 | Safran | 133,04 Md€ |
 | 6 | Schneider Electric | 132,81 Md€ |
-| 7 | Hermès | 128,66 Md€ |
-| 8 | Sanofi | 118,06 Md€ |
-| 9 | Air Liquide | 117,57 Md€ |
-| 10 | BNP Paribas | 100,28 Md€ |
+| 7 | Hermès | 128,77 Md€ |
+| 8 | Sanofi | 118,36 Md€ |
+| 9 | Air Liquide | 117,64 Md€ |
+| 10 | BNP Paribas | 100,94 Md€ |
 
 ### Rendements du dividende les plus élevés
 
 | # | Société | Rendement |
 |---:|---|---:|
-| 1 | Crédit Agricole | 10,74 % |
-| 2 | Renault | 8,45 % |
-| 3 | Carrefour | 7,07 % |
-| 4 | Teleperformance | 6,83 % |
-| 5 | BNP Paribas | 6,82 % |
-| 6 | Pernod Ricard | 6,51 % |
-| 7 | Edenred | 5,32 % |
-| 8 | Engie | 5,15 % |
-| 9 | AXA | 4,88 % |
-| 10 | Orange | 4,84 % |
+| 1 | Crédit Agricole | 10,97 % |
+| 2 | Renault | 8,27 % |
+| 3 | Teleperformance | 7,27 % |
+| 4 | Carrefour | 7,16 % |
+| 5 | BNP Paribas | 7,06 % |
+| 6 | Pernod Ricard | 6,61 % |
+| 7 | Edenred | 5,49 % |
+| 8 | Engie | 5,20 % |
+| 9 | AXA | 5,01 % |
+| 10 | Unibail-Rodamco-Westfield | 4,75 % |
 
 ### PER les plus bas (bénéfices positifs)
 
 | # | Société | PER |
 |---:|---|---:|
-| 1 | Michelin | 3,13 |
-| 2 | Orange | 3,88 |
-| 3 | Carrefour | 6,30 |
-| 4 | Crédit Agricole | 7,56 |
-| 5 | Teleperformance | 7,83 |
-| 6 | BNP Paribas | 8,01 |
-| 7 | Société Générale | 8,10 |
-| 8 | Renault | 8,13 |
-| 9 | Unibail-Rodamco-Westfield | 8,77 |
-| 10 | TotalEnergies | 8,83 |
+| 1 | Michelin | 3,16 |
+| 2 | Orange | 3,99 |
+| 3 | Carrefour | 6,35 |
+| 4 | Crédit Agricole | 7,49 |
+| 5 | Teleperformance | 8,01 |
+| 6 | BNP Paribas | 8,06 |
+| 7 | Société Générale | 8,21 |
+| 8 | Renault | 8,22 |
+| 9 | Unibail-Rodamco-Westfield | 8,84 |
+| 10 | TotalEnergies | 8,88 |
 <!-- CLASSEMENT:FIN -->
 
 ## Tri d'un fichier CSV
