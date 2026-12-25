@@ -7,7 +7,7 @@ Petit outil en Python pour trier et filtrer une liste d'actions : variation du j
 Ce tableau se met à jour tout seul : toutes les heures pendant la séance de Paris, GitHub récupère les vrais cours sur Yahoo Finance et refait le tri. Le programme est dans `classement.py`, et l'automatisation dans `.github/workflows/classement.yml`.
 
 <!-- CLASSEMENT:DEBUT -->
-_Mis à jour le 24/12/2026 à 22:33 (heure de Paris). Derniers cours : 24/12/2026 14:04, différés d'environ 15 min. Source : Yahoo Finance. 40 valeurs du CAC 40._
+_Mis à jour le 25/12/2026 à 16:48 (heure de Paris). Derniers cours : 24/12/2026 14:04, différés d'environ 15 min. Source : Yahoo Finance. 40 valeurs du CAC 40._
 
 ### Plus fortes hausses du jour
 
@@ -48,15 +48,15 @@ _Mis à jour le 24/12/2026 à 22:33 (heure de Paris). Derniers cours : 24/12/202
 
 | # | Société | Rendement |
 |---:|---|---:|
-| 1 | Crédit Agricole | 10,86 % |
-| 2 | Renault | 7,69 % |
-| 3 | Carrefour | 7,32 % |
-| 4 | Teleperformance | 7,17 % |
-| 5 | Pernod Ricard | 6,91 % |
-| 6 | BNP Paribas | 6,78 % |
-| 7 | Edenred | 5,24 % |
-| 8 | Engie | 5,09 % |
-| 9 | AXA | 4,78 % |
+| 1 | Crédit Agricole | 10,81 % |
+| 2 | Renault | 7,53 % |
+| 3 | Carrefour | 7,25 % |
+| 4 | Teleperformance | 7,12 % |
+| 5 | Pernod Ricard | 6,90 % |
+| 6 | BNP Paribas | 6,76 % |
+| 7 | Edenred | 5,21 % |
+| 8 | Engie | 5,07 % |
+| 9 | AXA | 4,76 % |
 | 10 | Unibail-Rodamco-Westfield | 4,68 % |
 
 ### PER les plus bas (bénéfices positifs)
@@ -64,15 +64,15 @@ _Mis à jour le 24/12/2026 à 22:33 (heure de Paris). Derniers cours : 24/12/202
 | # | Société | PER |
 |---:|---|---:|
 | 1 | Michelin | 3,24 |
-| 2 | Orange | 4,25 |
+| 2 | Orange | 4,21 |
 | 3 | Carrefour | 6,22 |
-| 4 | Crédit Agricole | 7,45 |
+| 4 | Crédit Agricole | 7,59 |
 | 5 | Teleperformance | 7,98 |
 | 6 | BNP Paribas | 8,36 |
 | 7 | Société Générale | 8,59 |
 | 8 | Unibail-Rodamco-Westfield | 8,90 |
 | 9 | Renault | 8,93 |
-| 10 | TotalEnergies | 9,16 |
+| 10 | TotalEnergies | 9,05 |
 <!-- CLASSEMENT:FIN -->
 
 ## Tri d'un fichier CSV
