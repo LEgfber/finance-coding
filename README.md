@@ -7,7 +7,7 @@ Petit outil en Python pour trier et filtrer une liste d'actions : variation du j
 Ce tableau se met à jour tout seul : toutes les heures pendant la séance de Paris, GitHub récupère les vrais cours sur Yahoo Finance et refait le tri. Le programme est dans `classement.py`, et l'automatisation dans `.github/workflows/classement.yml`.
 
 <!-- CLASSEMENT:DEBUT -->
-_Mis à jour le 30/12/2026 à 23:12 (heure de Paris). Derniers cours : 30/12/2026 17:39, différés d'environ 15 min. Source : Yahoo Finance. 40 valeurs du CAC 40._
+_Mis à jour le 30/12/2026 à 23:29 (heure de Paris). Derniers cours : 30/12/2026 17:39, différés d'environ 15 min. Source : Yahoo Finance. 40 valeurs du CAC 40._
 
 ### Plus fortes hausses du jour
 
@@ -72,7 +72,7 @@ _Mis à jour le 30/12/2026 à 23:12 (heure de Paris). Derniers cours : 30/12/202
 | 7 | Société Générale | 8,75 |
 | 8 | Renault | 8,87 |
 | 9 | Unibail-Rodamco-Westfield | 8,89 |
-| 10 | TotalEnergies | 9,25 |
+| 10 | TotalEnergies | 9,37 |
 <!-- CLASSEMENT:FIN -->
 
 ## Tri d'un fichier CSV
