@@ -7,7 +7,7 @@ Petit outil en Python pour trier et filtrer une liste d'actions : variation du j
 Ce tableau se met à jour tout seul : toutes les heures pendant la séance de Paris, GitHub récupère les vrais cours sur Yahoo Finance et refait le tri. Le programme est dans `classement.py`, et l'automatisation dans `.github/workflows/classement.yml`.
 
 <!-- CLASSEMENT:DEBUT -->
-_Mis à jour le 31/12/2026 à 23:14 (heure de Paris). Derniers cours : 31/12/2026 14:04, différés d'environ 15 min. Source : Yahoo Finance. 40 valeurs du CAC 40._
+_Mis à jour le 01/01/2027 à 17:47 (heure de Paris). Derniers cours : 31/12/2026 14:04, différés d'environ 15 min. Source : Yahoo Finance. 40 valeurs du CAC 40._
 
 ### Plus fortes hausses du jour
 
@@ -49,22 +49,22 @@ _Mis à jour le 31/12/2026 à 23:14 (heure de Paris). Derniers cours : 31/12/202
 | # | Société | Rendement |
 |---:|---|---:|
 | 1 | Crédit Agricole | 10,69 % |
-| 2 | Renault | 7,59 % |
-| 3 | Carrefour | 7,26 % |
-| 4 | Pernod Ricard | 6,98 % |
-| 5 | Teleperformance | 6,98 % |
-| 6 | BNP Paribas | 6,66 % |
+| 2 | Renault | 7,66 % |
+| 3 | Carrefour | 7,27 % |
+| 4 | Teleperformance | 7,01 % |
+| 5 | Pernod Ricard | 7,00 % |
+| 6 | BNP Paribas | 6,68 % |
 | 7 | Edenred | 5,21 % |
-| 8 | Engie | 5,08 % |
-| 9 | AXA | 4,73 % |
-| 10 | Unibail-Rodamco-Westfield | 4,69 % |
+| 8 | Engie | 5,11 % |
+| 9 | Unibail-Rodamco-Westfield | 4,75 % |
+| 10 | AXA | 4,73 % |
 
 ### PER les plus bas (bénéfices positifs)
 
 | # | Société | PER |
 |---:|---|---:|
 | 1 | Michelin | 3,20 |
-| 2 | Orange | 4,26 |
+| 2 | Orange | 4,27 |
 | 3 | Carrefour | 6,21 |
 | 4 | Crédit Agricole | 7,68 |
 | 5 | Teleperformance | 8,12 |
